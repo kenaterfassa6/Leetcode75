@@ -27,6 +27,7 @@ class Solution:
         odd.next = even_start
         return head
 ```
+![Uploading image.png…]()
 
 ## 1. Problem in my own words:
 
