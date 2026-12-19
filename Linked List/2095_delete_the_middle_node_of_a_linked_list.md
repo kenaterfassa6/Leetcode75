@@ -26,7 +26,7 @@ class Solution:
         return head
 ```
 
-**image**
+<img width="1873" height="908" alt="image" src="https://github.com/user-attachments/assets/45b19ee6-31c2-4d28-8e53-88a3a0846f3a" />
 
 ## 1. Problem in my own words:
 
