@@ -32,6 +32,7 @@ class Solution:
 
         return total
 ```
+<img width="1878" height="929" alt="image" src="https://github.com/user-attachments/assets/07cd4fc0-79d7-4959-80fa-a083a418cc8a" />
 
 ## 1. Problem in my own words
 
