@@ -1,7 +1,9 @@
+from collections import deque
+
 class Solution:
     def predictPartyVictory(self, senate: str) -> str:
-        radiant = []
-        dire = []
+        radiant = deque()
+        dire = deque()
 
         n = len(senate)
 
@@ -12,8 +14,8 @@ class Solution:
                 dire.append(i)
 
         while radiant and dire:
-            r = radiant.pop(0)
-            d = dire.pop(0)
+            r = radiant.popleft()
+            d = dire.popleft()
 
             if r < d:
                 radiant.append(r + n)
@@ -23,4 +25,4 @@ class Solution:
         if radiant:
             return "Radiant"
         else:
-            return "Dire" 
+            return "Dire"
